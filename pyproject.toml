@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "large-format-recovery"
+version = "0.1.0"
+description = "A host-side recovery framework for large-format print jobs"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+large-format-recovery = "backend.print_recovery.cli:main"
+large-format-recovery-ui = "backend.print_recovery.ui:main"
+large-format-recovery-service = "backend.print_recovery.service:main"
+
+[project.optional-dependencies]
+printer = ["pywin32>=305; platform_system == \"Windows\""]
+
+[tool.setuptools]
+packages = ["backend", "backend.print_recovery"]

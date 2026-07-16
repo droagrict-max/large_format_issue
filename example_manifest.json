@@ -1,0 +1,7 @@
+{
+  "job_name": "production-demo",
+  "total_bands": 12,
+  "band_height_mm": 5.0,
+  "overlap_bands": 1,
+  "recovery_margin_mm": 10.0
+}

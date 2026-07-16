@@ -1,0 +1,24 @@
+Recovery Engine Quick Start
+==========================
+
+This folder contains the internal large-format recovery engine for managing print interruptions.
+
+How to run
+----------
+1. Install Python 3.10+ if needed.
+2. Open a terminal in this folder.
+3. Run:
+   python -m pip install -e .
+4. Run:
+   python launch_recovery_pilot.py example_manifest.json 4 recovery_state.json recovery_journal.json
+
+What this does
+--------------
+- creates a recovery plan,
+- writes a recovery journal,
+- and calculates a recovery workflow after an interruption.
+
+For Windows users
+-----------------
+Use the batch file:
+   recovery_pilot.bat example_manifest.json 4 recovery_state.json recovery_journal.json
